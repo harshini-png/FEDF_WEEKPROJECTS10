@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- IMAGE HEADER -->
+    <img src="dashboard.png" class="header-img" />
+
+    <h1>Employee Performance Dashboard</h1>
+
+    <div class="btn-group">
+      <button onclick="addEmployee()">➕ Add Employee</button>
+      <button onclick="updateScore()">⬆ Update Score</button>
+      <button onclick="downloadPDF()">📄 Download</button>
+    </div>
+
+    <input type="text" placeholder="Search Employee..." class="search-box" onkeyup="searchEmployee(this.value)">
+
+    <div id="app"></div>
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

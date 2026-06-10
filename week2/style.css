@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #e3f2fd, #f8f9fa);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* MAIN CARD */
+.container {
+  width: 90%;
+  max-width: 950px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* HEADER IMAGE */
+.header-img {
+  width: 100%;
+  height: 180px;
+  object-fit:fill;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* TITLE */
+h1 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 14px;
+  margin: 5px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* SEARCH */
+.search-box {
+  width: 80%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+th {
+  background: #007bff;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f1f1f1;
+}
+
+/* ATTENDANCE BUTTON */
+td button {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
